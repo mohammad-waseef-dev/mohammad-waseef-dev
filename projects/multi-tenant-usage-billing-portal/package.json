@@ -1,9 +1,0 @@
-{
-  "name": "multi-tenant-usage-billing-portal",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "test": "node --test"
-  }
-}
